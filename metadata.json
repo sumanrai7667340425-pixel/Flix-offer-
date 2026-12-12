@@ -1,0 +1,6 @@
+{
+  "name": "PLIX - 5 In 1 Gift Box | Build Your Own Box",
+  "description": "Build your dream PLIX box today! Get any 5 plant-based skincare, haircare & wellness products for Rs.499 only.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
