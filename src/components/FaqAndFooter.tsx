@@ -150,23 +150,6 @@ export const FaqAndFooter: React.FC<FaqAndFooterProps> = ({
             </div>
           </div>
 
-          {/* Exact Verbatim Company Details (01:33) */}
-          <div className="pt-5 text-[13px] text-white/90 leading-relaxed space-y-1.5">
-            <p className="font-semibold text-white">
-              Company Name: SATIYA NUTRACEUTICALS PRIVATE LIMITED CIN: U74999MH2020PTC337674
-            </p>
-            <p>
-              Corporate office address: A Wing, 14th Flr, Unit No 1/4/5, A Block Tradelink, Kamala
-              Mills Compound, Senapati Bapat Marg, Lower Parel(W), Mumbai, Maharashtra, India,
-              400012.
-            </p>
-            <p>
-              Regd office: BUILDING NO B3/ 2C, ASMEETA TEXTILE PARK KONGAON, KALYAN-BHIWANDI ROAD,
-              BHIWANDI, Thane, Maharashtra, India, 421311.
-            </p>
-            <p>Email: hello@plixlife.com</p>
-          </div>
-
           {/* Newsletter Sign Up Block (01:33 - 01:34) */}
           <div className="mt-7 mb-8 text-center max-w-md mx-auto">
             <h3 className="text-[20px] font-medium text-white leading-snug mb-4">
@@ -257,9 +240,13 @@ export const FaqAndFooter: React.FC<FaqAndFooterProps> = ({
               <h4 className="text-[16px] font-bold text-white mb-3">Connect</h4>
               <ul className="space-y-2 text-[#A7F3C0]">
                 <li>
-                  <a href="mailto:hello@plixlife.com" className="hover:text-white transition-colors">
+                  <button
+                    type="button"
+                    onClick={onOpenTrack}
+                    className="hover:text-white transition-colors cursor-pointer text-left"
+                  >
                     Customer Care Details
-                  </a>
+                  </button>
                 </li>
                 <li>
                   <button
@@ -280,14 +267,22 @@ export const FaqAndFooter: React.FC<FaqAndFooterProps> = ({
                   </button>
                 </li>
                 <li>
-                  <a href="mailto:hello@plixlife.com" className="hover:text-white transition-colors">
+                  <button
+                    type="button"
+                    onClick={onOpenTrack}
+                    className="hover:text-white transition-colors cursor-pointer text-left"
+                  >
                     Bugs &amp; Suggestion
-                  </a>
+                  </button>
                 </li>
                 <li>
-                  <a href="mailto:hello@plixlife.com" className="hover:text-white transition-colors">
+                  <button
+                    type="button"
+                    onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
+                    className="hover:text-white transition-colors cursor-pointer text-left"
+                  >
                     Career
-                  </a>
+                  </button>
                 </li>
               </ul>
             </div>
@@ -327,9 +322,7 @@ export const FaqAndFooter: React.FC<FaqAndFooterProps> = ({
                 <li>Refund &amp; Cancellation</li>
                 <li>Privacy Policy</li>
                 <li>Terms &amp; Conditions</li>
-                <li className="pt-1 text-white/95">hello@plixlife.com</li>
-                <li className="text-white/95 tabular-nums">+91 93218 60981</li>
-                <li className="text-white/80 text-[12.5px]">
+                <li className="text-white/80 text-[12.5px] pt-1">
                   Monday to Friday - 10:00 am to 7:00 pm
                 </li>
                 <li className="text-white/80 text-[12.5px]">Saturday &amp; Sunday - Closed</li>
